@@ -1,0 +1,17 @@
+{
+  "name": "MOKNOONI PUZZLE",
+  "short_name": "목눈이 퍼즐",
+  "description": "색 구역·행·열마다 목눈이 한 마리. 인접 금지. 논리 배치 퍼즐.",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EFE3D1",
+  "theme_color": "#EFE3D1",
+  "icons": [
+    { "src": "icon-180.png",  "sizes": "180x180",   "type": "image/png" },
+    { "src": "icon-512.png",  "sizes": "512x512",   "type": "image/png", "purpose": "any" },
+    { "src": "icon-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}
